@@ -37,7 +37,7 @@ export default async function LeavesPage() {
         <div>
           <h1 className="text-2xl font-semibold tracking-tight">Time off</h1>
           <p className="mt-1 text-muted-foreground">
-            Request time off and keep track of your balance and requests.
+            Ask for time off, see how many days you have left, and follow each request.
           </p>
         </div>
         <ApplyLeaveDialog />
