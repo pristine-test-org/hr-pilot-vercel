@@ -88,7 +88,7 @@ export function ApplyLeaveDialog() {
     >
       <DialogTrigger render={<Button />}>
         <Plus className="h-4 w-4" />
-        Apply for leave
+        Continue
       </DialogTrigger>
       <DialogContent className="sm:max-w-md">
         <form onSubmit={handleSubmit}>
