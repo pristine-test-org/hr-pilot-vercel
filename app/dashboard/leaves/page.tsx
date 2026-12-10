@@ -33,7 +33,7 @@ export default async function LeavesPage() {
 
   return (
     <div className="space-y-8">
-      <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+      <div className="flex flex-col justify-between gap-4 border-b pb-6 sm:flex-row sm:items-end">
         <div>
           <h1 className="text-2xl font-semibold tracking-tight">Time off</h1>
           <p className="mt-1 text-muted-foreground">
@@ -43,7 +43,7 @@ export default async function LeavesPage() {
         <ApplyLeaveDialog />
       </div>
 
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+      <div className="grid grid-cols-1 gap-6 rounded-xl border bg-muted/40 p-4 sm:grid-cols-2 sm:p-6">
         <StatCard
           icon={CalendarDays}
           label="Annual leave balance"
