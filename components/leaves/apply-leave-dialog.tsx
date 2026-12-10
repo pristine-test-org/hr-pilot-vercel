@@ -95,7 +95,7 @@ export function ApplyLeaveDialog() {
           <DialogHeader>
             <DialogTitle>Apply for leave</DialogTitle>
             <DialogDescription>
-              Fill in your dates. Next, you can check everything before it goes to your admin.
+              Submit a new leave request. Your admin will review and approve or reject it.
             </DialogDescription>
           </DialogHeader>
 
@@ -158,7 +158,7 @@ export function ApplyLeaveDialog() {
           <DialogFooter>
             <Button type="submit" disabled={loading} className="w-full sm:w-auto">
               {loading && <Loader2 className="h-4 w-4 animate-spin" />}
-              Continue
+              Submit request
             </Button>
           </DialogFooter>
         </form>
