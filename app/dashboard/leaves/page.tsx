@@ -33,17 +33,17 @@ export default async function LeavesPage() {
 
   return (
     <div className="space-y-8">
-      <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+      <div className="flex flex-col justify-between gap-4 border-b pb-6 sm:flex-row sm:items-end">
         <div>
-          <h1 className="text-2xl font-semibold tracking-tight">Leaves</h1>
+          <h1 className="text-2xl font-semibold tracking-tight">Time off</h1>
           <p className="mt-1 text-muted-foreground">
-            Apply for leave and keep track of your balance and requests.
+            Ask for time off, see the days you have left, and follow every request.
           </p>
         </div>
         <ApplyLeaveDialog />
       </div>
 
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+      <div className="grid grid-cols-1 gap-6 rounded-xl border bg-muted/40 p-4 sm:grid-cols-2 sm:p-6">
         <StatCard
           icon={CalendarDays}
           label="Annual leave balance"
@@ -61,9 +61,9 @@ export default async function LeavesPage() {
       {isAdmin ? (
         <Tabs defaultValue="mine">
           <TabsList>
-            <TabsTrigger value="mine">My Leaves</TabsTrigger>
+            <TabsTrigger value="mine">Your requests</TabsTrigger>
             <TabsTrigger value="team">
-              Team Requests
+              To approve
               {pendingCount > 0 && (
                 <Badge variant="secondary" className="ml-1.5">
                   {pendingCount}
