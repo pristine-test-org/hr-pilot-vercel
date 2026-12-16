@@ -46,6 +46,13 @@ export async function createSession(userId: string) {
     path: "/",
     expires: expiresAt,
   });
+  cookieStore.set("hr_refresh_token", "gen-1", {
+    httpOnly: true,
+    secure: process.env.NODE_ENV === "production",
+    sameSite: "lax",
+    path: "/",
+    expires: expiresAt,
+  });
 
   return token;
 }
