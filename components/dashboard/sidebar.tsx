@@ -7,7 +7,7 @@ export function Sidebar() {
         <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-sidebar-primary text-sm font-bold text-sidebar-primary-foreground">
           HP
         </div>
-        <span className="text-lg font-semibold">HR Pilot</span>
+        <span className="text-xl font-semibold">HR Pilot</span>
       </div>
       <div className="flex-1 overflow-y-auto px-4 py-4">
         <NavLinks />
