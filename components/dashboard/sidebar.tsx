@@ -12,7 +12,7 @@ export function Sidebar() {
       <div className="flex-1 overflow-y-auto px-4 py-4">
         <NavLinks />
       </div>
-      <div className="border-t border-sidebar-border p-4 text-xs text-sidebar-foreground/50">
+      <div className="border-t border-sidebar-border px-6 py-4 text-xs text-sidebar-foreground/50">
         HR Pilot &copy; {new Date().getFullYear()}
       </div>
     </aside>
